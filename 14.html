@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una Nota de Amor para Ti</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace; /* Fuente que simula escritura a mano */
+            background: linear-gradient(to bottom, #ffe6e6, #ffcccc);
+            background-image: radial-gradient(circle, #ff69b4 1px, transparent 1px); /* Patrón de corazones sutiles */
+            background-size: 20px 20px; /* Tamaño del patrón */
+            color: #333;
+            text-align: left; /* Alineación para simular cuaderno */
+            padding: 50px;
+            margin: 0;
+            line-height: 1.8; /* Espaciado para líneas de cuaderno */
+            position: relative;
+        }
+        /* Nubes rosas en las esquinas */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 50px;
+            height: 30px;
+            background: #ffb3ba; /* Rosa claro */
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            opacity: 0.7;
+        }
+        body::after {
+            content: '';
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 60px;
+            height: 35px;
+            background: #ffb3ba; /* Rosa claro */
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            opacity: 0.7;
+        }
+        .notebook {
+            background: #fff; /* Fondo blanco para la "hoja" */
+            border: 2px solid #ccc; /* Borde del cuaderno */
+            border-radius: 10px;
+            padding: 30px;
+            max-width: 700px;
+            margin: 0 auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        /* Líneas solo en los párrafos */
+        .notebook p {
+            position: relative;
+        }
+        .notebook p::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: repeating-linear-gradient(0deg, #f0f0f0, #f0f0f0 1px, transparent 1px, transparent 32px); /* Líneas ajustadas al line-height */
+            pointer-events: none;
+            z-index: -1;
+        }
+        h1 {
+            color: #d63384;
+            font-size: 2em;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.1em;
+            margin: 20px 0;
+            text-indent: 20px; /* Sangría para simular párrafos */
+        }
+        .song-link {
+            display: block;
+            margin: 30px auto;
+            padding: 15px 30px;
+            background-color: #d63384;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 1.1em;
+            text-align: center;
+            width: fit-content;
+            transition: background-color 0.3s;
+        }
+        .song-link:hover {
+            background-color: #b0246a;
+        }
+        .hearts {
+            text-align: center;
+            font-size: 2em;
+            color: #ff69b4;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="notebook">
+        <h1>¡Feliz Día de San Valentín! 💖</h1>
+        <p class="hearts">❤️❤️❤️</p>
+        <p>Holis, princesa 🥰 te dejé este sobrecito con una sorpresita ✨</p>
+        <p>Para decirte con todo mi corazón cuánto te amo, recordando cómo nos enamoramos hace ya tanto tiempo, cómo nuestros cuerpos y sentimientos se entrelazaron junto con nuestro destino… Qué curioso, ¿no? Cómo el tiempo nos llevó de la mano uno al lado del otro, saltando de un momento a otro, dibujando líneas que apuntaban a vos.</p>
+        <p>Cuando todo se vuelve de colores, se convierte en algo hermoso. Cuando llegamos al final de la línea veo tu hermoso brillo que me enamoró, tus ojitos bonitos y el brillo de tu ser. Pensar en tu felicidad me alegra el corazón y calma mi mente; mi corazón salta de alegría y siente que va en un tren a toda marcha. Tu brillo se siente como el sol en mi piel, siento que esto es el amor.</p>
+        <p>Me gustaría volver al pasado para que vos y yo volvamos a sentir lo que sentimos en aquel momento por primera vez, ese nerviosismo pero emoción dentro de mi ser. Verte tan brillante y radiante… A veces, sin poder expresar mis sentimientos, mi corazón se reprime, sintiendo una niebla poderosa entre mis brazos y tu ser.</p>
+        <p>Pero cuando estamos riéndonos, ya sea en una multitud y me sonreís de esa forma… volviendo a casa en la noche mientras el cielo se cubre y nuestros cuerpos se pegan… cuando nos abrazamos y te veo a los ojos distraídos y solo me regalás esa linda sonrisa… esos pequeños detalles que uno no ve siempre me vuelven a enamorar.</p>
+        <p>Cuando no sé de ti, no sé cómo estás y comienzo a extrañarte, me gustaría cerrar los ojos y que tu brillo me ilumine llenando mi corazón. Extrañándote veo esas facetas tan bonitas de vos. No siempre sé expresar mi amor y cuán importantes son las cosas para mí, aunque solo sea un simple “te amo” ❤️</p>
+        <p>Mi corazón es fuerte y lo dice desde el fondo de mi ser.</p>
+        <p>Y para que esta sorpresa sea aún más especial, aquí tienes una canción que me recuerda a nosotros:</p>
+        <a href="https://youtu.be/ezoAXKk-Dw8?si=1FdT58fFgli0kuqW" class="song-link" target="_blank">Escuchame 🎶</a>
+        <p class="hearts">❤️❤️❤️</p>
+    </div>
+</body>
+</html>
